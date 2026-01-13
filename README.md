@@ -1,16 +1,13 @@
-# React + Vite
+# 🎬 Movie Queue: React Dnd-Kit Trial
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Exploring the capabilities of **@dnd-kit** in a React environment. This project fetches a list of movies from an my [movies API](https://github.com/sonicakes/movies-api) and allows to custom-sort the movie list using drag-and-drop functionality.
 
-Currently, two official plugins are available:
+---
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+## 🛠️ Tech Stack
 
-## React Compiler
-
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
-
-## Expanding the ESLint configuration
-
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+* **Framework:** [React](https://reactjs.org/) (Vite)
+* **D&D Engine:** [@dnd-kit/core](https://dndkit.com/) & [@dnd-kit/sortable](https://dndkit.com/docs/packages/sortable)
+* **State Management:** React Hooks (`useState`, `useEffect`)
+* **Styling:** Tailwind CSS 
+* **API:** [Movies Api](https://github.com/sonicakes/movies-api)
